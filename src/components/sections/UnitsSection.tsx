@@ -78,45 +78,6 @@ export function UnitsSection() {
           </p>
         </Reveal>
 
-        {/* Seletor animado por cidade com indicador deslizante (layoutId) */}
-        <div className="flex flex-wrap items-center justify-center gap-2">
-          {UNITS.map((unit) => {
-            const active = unit.id === selectedUnitId;
-            return (
-              <button
-                key={unit.id}
-                type="button"
-                onClick={() => setSelectedUnitId(unit.id)}
-                className={cn(
-                  "relative rounded-full px-4 py-2 text-xs sm:text-sm font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-uniclan-red cursor-pointer",
-                  active
-                    ? "text-white"
-                    : "bg-white text-uniclan-slate border border-uniclan-hairline hover:border-uniclan-red/40 hover:text-uniclan-ink"
-                )}
-              >
-                {active ? (
-                  <motion.span
-                    layoutId="unit-pill-indicator"
-                    transition={{ type: "spring", stiffness: 380, damping: 32 }}
-                    className="absolute inset-0 rounded-full bg-uniclan-red shadow-sm"
-                  />
-                ) : null}
-                <span className="relative z-10 flex items-center gap-1.5">
-                  {unit.city}
-                  {unit.badge ? (
-                    <span
-                      className={cn(
-                        "hidden sm:inline-block h-1.5 w-1.5 rounded-full",
-                        active ? "bg-uniclan-yellow" : "bg-uniclan-yellow"
-                      )}
-                    />
-                  ) : null}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-
         {/* Palco Principal Equilibrado: Mapa (7 cols) + Card Spotlight da Unidade Ativa (5 cols) */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 items-stretch">
           <div className="lg:col-span-7">
