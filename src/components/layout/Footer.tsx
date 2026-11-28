@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { Facebook, Instagram, ShieldCheck } from "lucide-react";
 import { UniclanLogo } from "@/components/brand/UniclanLogo";
@@ -151,6 +152,33 @@ export function Footer() {
                 Preferências LGPD
               </button>
             </div>
+
+            <Link
+              href="/seguranca-ssl"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Site protegido por certificado SSL — Clique para ver detalhes de segurança em nova aba"
+              className="mt-2 flex items-center gap-3.5 rounded-xl border border-white/15 bg-white/[0.06] px-3.5 py-2.5 hover:bg-white/[0.12] hover:border-uniclan-yellow/60 transition-all group"
+            >
+              <Image
+                src="/images/selo-ssl-uniclan.png"
+                alt="Selo Secured SSL Encryption"
+                width={360}
+                height={453}
+                className="h-14 w-auto shrink-0 object-contain drop-shadow-sm transition-transform duration-200 group-hover:scale-105"
+              />
+              <div className="min-w-0">
+                <p className="font-display text-xs font-extrabold text-white tracking-tight">
+                  Site Protegido com SSL
+                </p>
+                <p className="text-[11px] leading-snug text-zinc-300 mt-0.5">
+                  Criptografia HTTPS ativa.{" "}
+                  <span className="text-uniclan-yellow font-semibold group-hover:underline">
+                    Ver detalhes →
+                  </span>
+                </p>
+              </div>
+            </Link>
           </div>
         </div>
 

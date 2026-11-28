@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.4,
       freq: "monthly" as const,
     },
+    { path: "/seguranca-ssl", priority: 0.6, freq: "monthly" as const },
     { path: "/termos-de-uso", priority: 0.4, freq: "monthly" as const },
   ];
 

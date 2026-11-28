@@ -15,6 +15,7 @@ const ROUTE_LABELS: Record<string, string> = {
   "/faq": "Perguntas Frequentes",
   "/contato": "Contato & Adesão",
   "/politica-de-privacidade": "Política de Privacidade",
+  "/seguranca-ssl": "Segurança & Certificado SSL",
   "/termos-de-uso": "Termos de Uso",
 };
 
