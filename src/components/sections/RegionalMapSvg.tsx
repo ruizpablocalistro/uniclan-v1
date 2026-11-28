@@ -1,6 +1,6 @@
 "use client";
 
-import { MapPin, Radio } from "lucide-react";
+import { MapPin } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { UNITS, type UnitItem } from "@/data/uniclan";
 import { cn } from "@/lib/utils";
@@ -37,9 +37,16 @@ export function RegionalMapSvg({
             Corredor Centro-Oeste Paulista
           </h3>
         </div>
-        <span className="inline-flex items-center gap-1.5 rounded-full bg-uniclan-red-tint border border-uniclan-red/15 px-3 py-1 text-xs font-bold text-uniclan-red shrink-0">
-          <Radio className="h-3.5 w-3.5 animate-pulse" />5 Cidades
-        </span>
+        <div
+          aria-hidden="true"
+          className="relative h-2 w-20 shrink-0 overflow-hidden rounded-full bg-uniclan-red-tint"
+        >
+          <motion.span
+            className="absolute inset-y-0 w-10 rounded-full bg-gradient-to-r from-uniclan-red via-uniclan-yellow to-uniclan-red"
+            animate={prefersReduced ? undefined : { x: ["-100%", "220%"] }}
+            transition={{ duration: 2.2, repeat: Infinity, ease: "easeInOut" }}
+          />
+        </div>
       </div>
 
       {/* Mapa SVG estilizado com eixos regionais, ondas de radar e pinos interativos */}
