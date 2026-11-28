@@ -1,0 +1,29 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Vercel
+.vercel
+
+# TypeScript
+*.tsbuildinfo
+
+# Misc
+.DS_Store
+*.pem
+npm-debug.log*
+.env
+.env*.local
+
+# Client raw archive assets
+Briefing Site Uniclan.docx
+Fotos-20261126T151607Z-1-001/
+Fotos-20261126T151607Z-1-001.zip
