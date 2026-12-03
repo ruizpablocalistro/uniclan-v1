@@ -182,17 +182,33 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Barra final de direitos e conformidade sem linha divisória */}
-        <div className="pt-2 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between text-xs text-zinc-300/80">
-          <p>
-            © {year}{" "}
-            <strong className="font-semibold text-white">Grupo Uniclan</strong>{" "}
-            — Saúde pra toda família. Todos os direitos reservados.
-          </p>
-          <p className="text-[11px] text-zinc-300/75">
-            Conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº
-            13.709/2018).
-          </p>
+        {/* Barra final de direitos, conformidade e créditos sem linha divisória */}
+        <div className="pt-2 flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between text-xs text-zinc-300/80">
+          <div className="space-y-1">
+            <p>
+              © {year}{" "}
+              <strong className="font-semibold text-white">Grupo Uniclan</strong>{" "}
+              — Saúde pra toda família. Todos os direitos reservados.
+            </p>
+            <p className="text-[11px] text-zinc-300/75">
+              Conformidade com a Lei Geral de Proteção de Dados (LGPD — Lei nº
+              13.709/2018).
+            </p>
+          </div>
+
+          <div className="inline-flex items-center gap-3 self-start lg:self-auto rounded-xl border border-white/10 bg-white/[0.05] px-4 py-2.5 backdrop-blur-sm shrink-0">
+            <span className="text-[11px] font-medium tracking-wide text-zinc-300/85 whitespace-nowrap">
+              Desenvolvido por
+            </span>
+            <span aria-hidden="true" className="h-5 w-px bg-white/15" />
+            <Image
+              src="/images/logo-vinze-filmes.png"
+              alt="Vinze Filmes"
+              width={420}
+              height={199}
+              className="h-8 sm:h-9 w-auto object-contain opacity-95"
+            />
+          </div>
         </div>
         </div>
       </div>

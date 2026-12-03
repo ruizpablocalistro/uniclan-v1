@@ -108,11 +108,8 @@ export function DifferentialsSection() {
                   <Reveal key={item.title} delay={idx * 0.08}>
                     <div className="group h-full rounded-2xl bg-white p-6 text-uniclan-ink shadow-elevated transition-transform duration-300 hover:-translate-y-1.5 flex flex-col items-center text-center justify-between space-y-5">
                       <div className="space-y-4 flex flex-col items-center">
-                        <div className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-uniclan-red-tint text-uniclan-red transition-colors group-hover:bg-uniclan-red group-hover:text-white">
+                        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-uniclan-red-tint text-uniclan-red transition-colors group-hover:bg-uniclan-red group-hover:text-white">
                           <Icon className="h-6 w-6" strokeWidth={1.85} />
-                          <span className="absolute -right-2 -top-2 flex h-5 w-5 items-center justify-center rounded-full bg-uniclan-yellow font-display text-[10px] font-extrabold text-uniclan-ink">
-                            0{idx + 1}
-                          </span>
                         </div>
 
                         <h3 className="font-display text-lg sm:text-xl font-bold text-uniclan-ink">

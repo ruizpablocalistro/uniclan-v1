@@ -118,11 +118,8 @@ export function HowItWorksSection() {
               return (
                 <Reveal key={item.step} delay={idx * 0.12}>
                   <div className="group relative flex flex-col items-center text-center rounded-3xl border border-uniclan-hairline bg-uniclan-ivory/50 p-7 sm:p-8 transition-all duration-300 hover:bg-white hover:shadow-elevated hover:border-uniclan-red/35 h-full">
-                    <div className="relative mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-white shadow-soft border border-uniclan-hairline transition-transform duration-300 group-hover:scale-105">
+                    <div className="mb-6 flex h-20 w-20 items-center justify-center rounded-2xl bg-white shadow-soft border border-uniclan-hairline transition-transform duration-300 group-hover:scale-105">
                       <Icon className="h-8 w-8 text-uniclan-red" />
-                      <span className="absolute -right-2.5 -top-2.5 flex h-8 w-8 items-center justify-center rounded-full bg-uniclan-yellow font-display text-xs font-extrabold text-uniclan-ink shadow-sm">
-                        {item.step}
-                      </span>
                     </div>
 
                     <span className="text-[11px] font-bold uppercase tracking-widest text-uniclan-red mb-1.5">

@@ -62,7 +62,6 @@ export function UnitsSection() {
     >
       <div className="container space-y-10">
         <Reveal className="mx-auto max-w-3xl text-center space-y-4">
-          <Badge variant="institutional">Nossas Unidades</Badge>
           <h2
             id="units-heading"
             className="font-display text-[1.75rem] sm:text-[2.2rem] lg:text-[2.5rem] font-bold text-uniclan-ink leading-[1.18] tracking-[-0.02em]"
