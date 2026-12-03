@@ -1,6 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="16" fill="#FFFFFF"/>
-  <path d="M16 16V35C16 44.5 23 51 32 51C41 51 48 44.5 48 35V16" stroke="#C8102E" stroke-width="5.5" stroke-linecap="round"/>
-  <path d="M23.5 16V34.5C23.5 40 27.2 44 32 44C36.8 44 40.5 40 40.5 34.5V16" stroke="#1E8E5A" stroke-width="4.5" stroke-linecap="round"/>
-  <circle cx="32" cy="21" r="4" fill="#F7B500"/>
+  <defs>
+    <linearGradient id="u-favicon-grad" x1="0" y1="0" x2="774" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#668138"/>
+      <stop offset="48%" stop-color="#A66226"/>
+      <stop offset="100%" stop-color="#E11826"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(14.6, 9) scale(0.045)">
+    <path d="M 18.5 620 V 141.25 A 122.75 122.75 0 0 1 264 141.25 V 620 C 264 715 325 759 387 759 C 449 759 509.5 715 509.5 620 V 141.25 A 122.75 122.75 0 0 1 755 141.25 V 620" stroke="url(#u-favicon-grad)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 18.5 620 C 18.5 880 168 1005 387 1005 C 606 1005 755 880 755 620" stroke="url(#u-favicon-grad)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 18.5 620 C 18.5 840 232 936 387 849 C 466 805 509.5 722 509.5 620" stroke="url(#u-favicon-grad)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 755 620 C 755 840 542 936 387 849 C 308 805 264 722 264 620" stroke="url(#u-favicon-grad)" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
 </svg>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Reveal } from "@/components/motion/MotionPrimitives";
+import { UniclanMonogram } from "@/components/brand/UniclanMonogram";
 import { ScrollTitleAccent } from "@/components/motion/ScrollTitleAccent";
 import { FAQS } from "@/data/uniclan";
 import { cn } from "@/lib/utils";
@@ -218,26 +219,14 @@ export function FaqSection({ isFullPage = false }: FaqSectionProps) {
                   />
                 </svg>
 
-                {/* Monograma sutil U ao fundo */}
-                <svg
-                  aria-hidden="true"
-                  viewBox="0 0 120 120"
-                  className="pointer-events-none absolute right-6 bottom-20 h-28 w-28 opacity-[0.06]"
-                  fill="none"
-                >
-                  <path
-                    d="M25 22V66C25 86 40 100 60 100C80 100 95 86 95 66V22"
-                    stroke="#FFFFFF"
-                    strokeWidth="10"
-                    strokeLinecap="round"
+                {/* Monograma oficial sutil U ao fundo */}
+                <div className="pointer-events-none absolute right-6 bottom-20 opacity-[0.07]">
+                  <UniclanMonogram
+                    strokeColor="#FFFFFF"
+                    strokeWidth={42}
+                    className="h-28 w-auto"
                   />
-                  <path
-                    d="M42 26V65C42 76 49 84 60 84C71 84 78 76 78 65V26"
-                    stroke="#F7B500"
-                    strokeWidth="8"
-                    strokeLinecap="round"
-                  />
-                </svg>
+                </div>
 
                 {/* Conteúdo centralizado */}
                 <div className="my-auto py-4">

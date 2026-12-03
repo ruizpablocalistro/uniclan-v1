@@ -9,6 +9,7 @@ import {
   useTransform,
 } from "framer-motion";
 import { cn } from "@/lib/utils";
+import { UNICLAN_MONOGRAM_PATH_LIST } from "@/components/brand/UniclanMonogram";
 
 export type MotifVariant =
   | "ecg-cross"
@@ -336,6 +337,20 @@ export function ScrollLineMotif({ variant, className }: ScrollLineMotifProps) {
 
           {variant === "uniclan-heart" && (
             <>
+              <defs>
+                <linearGradient
+                  id="uniclan-official-u-grad"
+                  x1="0"
+                  y1="0"
+                  x2="774"
+                  y2="0"
+                  gradientUnits="userSpaceOnUse"
+                >
+                  <stop offset="0%" stopColor="#668138" />
+                  <stop offset="48%" stopColor="#A66226" />
+                  <stop offset="100%" stopColor="#E11826" />
+                </linearGradient>
+              </defs>
               <motion.path
                 d="M 12 48 C 165 48 290 48 408 48"
                 stroke={`url(#motif-grad-${variant})`}
@@ -343,20 +358,19 @@ export function ScrollLineMotif({ variant, className }: ScrollLineMotifProps) {
                 strokeLinecap="round"
                 style={pathStyle}
               />
-              <motion.path
-                d="M 426 20 V 48 C 426 63.5 437 74 450 74 C 463 74 474 63.5 474 48 V 20"
-                stroke="#C8102E"
-                strokeWidth="2.4"
-                strokeLinecap="round"
-                style={pathStyle}
-              />
-              <motion.path
-                d="M 436 22 V 47 C 436 57 442 64 450 64 C 458 64 464 57 464 47 V 22"
-                stroke="#1E8E5A"
-                strokeWidth="2"
-                strokeLinecap="round"
-                style={pathStyle}
-              />
+              <g transform="translate(425.8125, 16) scale(0.0625)">
+                {UNICLAN_MONOGRAM_PATH_LIST.map((d, idx) => (
+                  <motion.path
+                    key={idx}
+                    d={d}
+                    stroke="url(#uniclan-official-u-grad)"
+                    strokeWidth={38}
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    style={pathStyle}
+                  />
+                ))}
+              </g>
               <motion.path
                 d="M 492 48 C 610 48 735 48 888 48"
                 stroke={`url(#motif-grad-${variant})`}
@@ -370,13 +384,6 @@ export function ScrollLineMotif({ variant, className }: ScrollLineMotifProps) {
                 strokeWidth="1.2"
                 strokeLinecap="round"
                 style={pathStyle}
-              />
-              <motion.circle
-                cx="450"
-                cy="27"
-                r="4.2"
-                fill="#F7B500"
-                style={accentStyle}
               />
             </>
           )}

@@ -477,7 +477,7 @@ export const UNITS: UnitItem[] = [
       "5518991057355",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Av.+Jos%C3%A9+Vieira+da+Cunha+e+Silva,+414,+Centro,+Assis+-+SP",
-    mapCoords: { x: 18, y: 52 },
+    mapCoords: { x: 16, y: 47.1 },
   },
   {
     id: "bauru",
@@ -493,7 +493,7 @@ export const UNITS: UnitItem[] = [
       "5518991057355",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Rua+Ara%C3%BAjo+Leite,+23-65,+Bauru+-+SP",
-    mapCoords: { x: 82, y: 24 },
+    mapCoords: { x: 84, y: 18 },
   },
   {
     id: "chavantes",
@@ -508,7 +508,7 @@ export const UNITS: UnitItem[] = [
       "5518991057355",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Rua+Coronel+J%C3%BAlio+Silva,+458,+Centro,+Chavantes+-+SP",
-    mapCoords: { x: 58, y: 80 },
+    mapCoords: { x: 51.6, y: 79.7 },
   },
   {
     id: "ourinhos",
@@ -523,7 +523,7 @@ export const UNITS: UnitItem[] = [
       "5518991057355",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Rua+Joaquim+de+Azevedo,+956,+Vila+Moraes,+Ourinhos+-+SP",
-    mapCoords: { x: 43, y: 72 },
+    mapCoords: { x: 44, y: 75 },
   },
   {
     id: "santa-cruz",
@@ -538,7 +538,7 @@ export const UNITS: UnitItem[] = [
       "5518991057355",
     mapsUrl:
       "https://www.google.com/maps/search/?api=1&query=Rua+Marechal+Bitencourt,+898,+Centro,+Santa+Cruz+do+Rio+Pardo+-+SP",
-    mapCoords: { x: 63, y: 55 },
+    mapCoords: { x: 55.7, y: 67.7 },
   },
 ];
 

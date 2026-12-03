@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { UniclanMonogram } from "@/components/brand/UniclanMonogram";
 
 const ROUTE_LABELS: Record<string, string> = {
   "/": "Início • Saúde pra toda família",
@@ -84,44 +85,8 @@ export function PageTransitionSplash() {
             transition={{ duration: 0.26, ease: [0.22, 1, 0.36, 1] }}
             className="relative flex flex-col items-center gap-3 text-center px-6"
           >
-            <div className="relative flex h-16 w-16 items-center justify-center rounded-2xl bg-white/10 border border-white/25 backdrop-blur-md shadow-2xl">
-              <svg
-                viewBox="0 0 36 36"
-                className="h-9 w-9"
-                fill="none"
-              >
-                <motion.path
-                  d="M6.5 6.5V19.5C6.5 26.1 11.4 31 18 31C24.6 31 29.5 26.1 29.5 19.5V6.5"
-                  stroke="#FFFFFF"
-                  strokeWidth="3.2"
-                  strokeLinecap="round"
-                  initial={{ pathLength: 0 }}
-                  animate={{ pathLength: 1 }}
-                  transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
-                />
-                <motion.path
-                  d="M11.8 6.5V19.2C11.8 22.9 14.4 25.8 18 25.8C21.6 25.8 24.2 22.9 24.2 19.2V6.5"
-                  stroke="#4ADE80"
-                  strokeWidth="2.8"
-                  strokeLinecap="round"
-                  initial={{ pathLength: 0 }}
-                  animate={{ pathLength: 1 }}
-                  transition={{
-                    duration: 0.36,
-                    delay: 0.08,
-                    ease: [0.22, 1, 0.36, 1],
-                  }}
-                />
-                <motion.circle
-                  cx="18"
-                  cy="10.5"
-                  r="2.4"
-                  fill="#F7B500"
-                  initial={{ scale: 0 }}
-                  animate={{ scale: 1 }}
-                  transition={{ duration: 0.22, delay: 0.16 }}
-                />
-              </svg>
+            <div className="relative flex h-20 w-20 items-center justify-center rounded-2xl bg-white/95 border border-white shadow-[0_20px_50px_rgba(0,0,0,0.32)]">
+              <UniclanMonogram animated className="h-12 w-auto" />
             </div>
 
             <div className="space-y-0.5">
