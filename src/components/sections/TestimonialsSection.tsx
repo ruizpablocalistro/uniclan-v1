@@ -6,7 +6,6 @@ import { ArrowRight, MapPin, Quote, Star } from "lucide-react";
 import { motion } from "framer-motion";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { ScrollTitleAccent } from "@/components/motion/ScrollTitleAccent";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { TESTIMONIALS } from "@/data/uniclan";
 import { cn } from "@/lib/utils";
@@ -46,7 +45,6 @@ export function TestimonialsSection({
     >
       <div className="container">
         <Reveal className="mx-auto max-w-3xl text-center space-y-4">
-          <Badge variant="yellow">Avaliações e Depoimentos</Badge>
           <h2
             id="testimonials-heading"
             className="font-display text-[1.75rem] sm:text-[2.2rem] lg:text-[2.5rem] font-bold text-uniclan-ink leading-[1.18] tracking-[-0.02em]"

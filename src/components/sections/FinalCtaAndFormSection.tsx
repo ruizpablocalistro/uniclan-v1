@@ -13,7 +13,6 @@ import { motion, useReducedMotion, useScroll, useSpring } from "framer-motion";
 import { WhatsAppIcon } from "@/components/brand/WhatsAppIcon";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { ScrollTitleAccent } from "@/components/motion/ScrollTitleAccent";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input, Select } from "@/components/ui/input";
 import { INTEREST_OPTIONS, SITE_CONFIG, UNITS } from "@/data/uniclan";
@@ -176,7 +175,6 @@ export function FinalCtaAndFormSection() {
             {/* Coluna Esquerda: Headline Persuasiva & WhatsApp Direto */}
             <Reveal className="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col justify-between text-white space-y-8">
               <div className="space-y-5">
-                <Badge variant="dark">Atendimento &amp; Adesão</Badge>
                 <h2
                   id="final-cta-heading"
                   className="font-display text-[1.75rem] sm:text-[2.2rem] lg:text-[2.5rem] font-bold text-white leading-[1.18] tracking-[-0.02em]"

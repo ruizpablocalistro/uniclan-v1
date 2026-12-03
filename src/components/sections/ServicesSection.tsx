@@ -7,7 +7,6 @@ import { ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { ScrollTitleAccent } from "@/components/motion/ScrollTitleAccent";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
   SERVICE_CATEGORIES,
@@ -39,7 +38,6 @@ export function ServicesSection({ isFullPage = false }: ServicesSectionProps) {
     >
       <div className="container">
         <Reveal className="mx-auto max-w-3xl text-center space-y-4">
-          <Badge variant="institutional">Nossos Serviços</Badge>
           <h2
             id="services-heading"
             className="font-display text-[1.75rem] sm:text-[2.2rem] lg:text-[2.5rem] font-bold text-uniclan-ink leading-[1.18] tracking-[-0.02em]"

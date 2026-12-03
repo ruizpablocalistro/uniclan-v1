@@ -26,7 +26,6 @@ import {
 } from "lucide-react";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { ScrollTitleAccent } from "@/components/motion/ScrollTitleAccent";
-import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import {
@@ -96,7 +95,6 @@ export function SpecialtiesSection({
         {/* Topo Split: Texto Institucional + Vitrine Fotográfica */}
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
           <Reveal className="lg:col-span-5 space-y-5">
-            <Badge variant="institutional">Especialidades Médicas</Badge>
             <h2
               id="specialties-heading"
               className="font-display text-[1.75rem] sm:text-[2.2rem] lg:text-[2.5rem] font-bold leading-[1.18] tracking-[-0.02em] text-uniclan-ink"

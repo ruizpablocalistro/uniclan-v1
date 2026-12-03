@@ -6,7 +6,6 @@ import { ArrowLeft, ArrowRight, Sparkles } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Reveal } from "@/components/motion/MotionPrimitives";
 import { ScrollTitleAccent } from "@/components/motion/ScrollTitleAccent";
-import { Badge } from "@/components/ui/badge";
 import { FAQS } from "@/data/uniclan";
 import { cn } from "@/lib/utils";
 
@@ -74,7 +73,6 @@ export function FaqSection({ isFullPage = false }: FaqSectionProps) {
       <div className="container">
         {/* Cabeçalho centralizado limpo */}
         <Reveal className="mx-auto max-w-2xl text-center space-y-4">
-          <Badge variant="institutional">Perguntas Frequentes</Badge>
           <h2
             id="faq-heading"
             className="font-display text-[1.75rem] sm:text-[2.2rem] lg:text-[2.5rem] font-bold text-uniclan-ink leading-[1.18] tracking-[-0.02em]"

@@ -46,30 +46,6 @@ export function HeroSection() {
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-6 space-y-6"
           >
-            {/* Card institucional moderno na área da saúde */}
-            <div className="inline-flex max-w-full items-center gap-3.5 rounded-2xl border border-white/90 bg-white/85 backdrop-blur-md px-4 py-3 shadow-soft ring-1 ring-uniclan-hairline/70">
-              <div className="relative flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-crimson-editorial text-white shadow-sm">
-                <HeartPulse className="h-5 w-5" strokeWidth={1.9} />
-                <span
-                  aria-hidden="true"
-                  className="absolute -right-1 -top-1 h-3 w-3 rounded-full border-2 border-white bg-uniclan-yellow"
-                />
-              </div>
-
-              <div className="min-w-0 space-y-0.5">
-                <p className="font-display text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.09em] text-uniclan-red truncate">
-                  Grupo Uniclan • Saúde pra toda família
-                </p>
-                <p className="flex items-center gap-1.5 text-xs sm:text-[13px] font-medium text-uniclan-slate">
-                  <MapPin
-                    className="h-3.5 w-3.5 text-uniclan-emerald shrink-0"
-                    strokeWidth={2}
-                  />
-                  <span>Cuidado integrado em 5 cidades no interior paulista</span>
-                </p>
-              </div>
-            </div>
-
             <h1
               id="hero-heading"
               className="font-display text-[2rem] sm:text-[2.55rem] lg:text-[2.9rem] xl:text-[3.15rem] font-bold leading-[1.2] tracking-[-0.02em] text-uniclan-ink"

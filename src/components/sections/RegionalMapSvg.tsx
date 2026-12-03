@@ -19,24 +19,19 @@ export function RegionalMapSvg({
     UNITS.find((u) => u.id === selectedUnitId) || UNITS[0];
 
   const routeHighlightMap: Record<string, string> = {
-    assis: "M 72 156 Q 130 198 172 216",
-    ourinhos: "M 72 156 Q 130 198 172 216 Q 214 235 232 240",
-    chavantes: "M 172 216 Q 214 235 232 240",
-    "santa-cruz": "M 172 216 Q 225 186 252 165",
-    bauru: "M 172 216 Q 225 186 252 165 Q 295 122 328 72",
+    assis: "M 86.4 156 Q 146 196 206.4 216",
+    ourinhos: "M 86.4 156 Q 146 196 206.4 216 Q 246 232 278.4 240",
+    chavantes: "M 206.4 216 Q 246 232 278.4 240",
+    "santa-cruz": "M 206.4 216 Q 260 188 302.4 165",
+    bauru: "M 206.4 216 Q 260 188 302.4 165 Q 352 122 393.6 72",
   };
 
   return (
     <div className="h-full rounded-3xl border border-uniclan-hairline bg-white p-5 sm:p-6 shadow-soft flex flex-col justify-between gap-4">
       <div className="flex items-center justify-between gap-3">
-        <div>
-          <span className="text-[11px] font-bold uppercase tracking-wider text-uniclan-red">
-            Mapa Regional • SP
-          </span>
-          <h3 className="font-display text-lg font-bold text-uniclan-ink">
-            Corredor Centro-Oeste Paulista
-          </h3>
-        </div>
+        <h3 className="font-display text-lg sm:text-xl font-bold text-uniclan-ink">
+          Corredor Centro-Oeste Paulista
+        </h3>
         <div
           aria-hidden="true"
           className="relative h-2 w-20 shrink-0 overflow-hidden rounded-full bg-uniclan-red-tint"
@@ -50,9 +45,9 @@ export function RegionalMapSvg({
       </div>
 
       {/* Mapa SVG estilizado com eixos regionais, ondas de radar e pinos interativos */}
-      <div className="relative aspect-[4/3] sm:aspect-[16/10] w-full overflow-hidden rounded-2xl border border-uniclan-hairline bg-gradient-to-br from-[#FAF8F6] via-[#FFF9F2] to-[#FFF1F2]">
+      <div className="relative aspect-[16/10] w-full overflow-hidden rounded-2xl border border-uniclan-hairline bg-gradient-to-br from-[#FAF8F6] via-[#FFF9F2] to-[#FFF1F2]">
         <svg
-          viewBox="0 0 400 300"
+          viewBox="0 0 480 300"
           className="h-full w-full"
           role="img"
           aria-label="Mapa ilustrado das cinco unidades do Grupo Uniclan no interior paulista"
@@ -76,13 +71,13 @@ export function RegionalMapSvg({
               <stop offset="100%" stopColor="#C8102E" stopOpacity="0" />
             </radialGradient>
           </defs>
-          <rect width="400" height="300" fill="url(#uniclan-grid)" />
+          <rect width="480" height="300" fill="url(#uniclan-grid)" />
 
-          {/* Contorno regional ilustrativo */}
+          {/* Contorno regional ilustrativo orgânico */}
           <path
-            d="M 35 125 Q 110 75 215 62 Q 315 28 365 65 Q 375 155 318 228 Q 252 272 175 256 Q 82 248 35 190 Z"
+            d="M 42 132 C 48 82, 160 64, 265 56 C 350 24, 424 22, 438 72 C 448 166, 384 242, 294 264 C 212 284, 126 254, 62 206 C 36 186, 36 158, 42 132 Z"
             fill="#FFFFFF"
-            fillOpacity="0.82"
+            fillOpacity="0.86"
             stroke="#E5DCD4"
             strokeWidth="2"
           />
@@ -91,7 +86,7 @@ export function RegionalMapSvg({
           {!prefersReduced ? (
             <motion.circle
               key={`glow-${activeUnit.id}`}
-              cx={activeUnit.mapCoords.x * 4}
+              cx={activeUnit.mapCoords.x * 4.8}
               cy={activeUnit.mapCoords.y * 3}
               r="34"
               fill="url(#uniclan-active-glow)"
@@ -103,7 +98,7 @@ export function RegionalMapSvg({
 
           {/* Eixos rodoviários com traçado animado */}
           <motion.path
-            d="M 72 156 Q 130 198 172 216 Q 214 235 232 240"
+            d="M 86.4 156 Q 146 196 206.4 216 Q 246 232 278.4 240"
             fill="none"
             stroke="#D6CCC2"
             strokeWidth="2.5"
@@ -114,7 +109,7 @@ export function RegionalMapSvg({
             transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           />
           <motion.path
-            d="M 172 216 Q 225 186 252 165 Q 295 122 328 72"
+            d="M 206.4 216 Q 260 188 302.4 165 Q 352 122 393.6 72"
             fill="none"
             stroke="#C8102E"
             strokeOpacity="0.28"
@@ -125,7 +120,7 @@ export function RegionalMapSvg({
             transition={{ duration: 1.0, delay: 0.15, ease: [0.22, 1, 0.36, 1] }}
           />
           <motion.path
-            d="M 232 240 L 252 165"
+            d="M 278.4 240 L 302.4 165"
             fill="none"
             stroke="#D6CCC2"
             strokeWidth="2"
@@ -151,18 +146,18 @@ export function RegionalMapSvg({
 
           {/* Rótulos de referência rodoviária */}
           <text
-            x="96"
-            y="248"
-            fontSize="9"
+            x="92"
+            y="256"
+            fontSize="9.5"
             fill="#9CA3AF"
             fontFamily="sans-serif"
           >
             Região de Ourinhos &amp; Assis
           </text>
           <text
-            x="244"
-            y="44"
-            fontSize="9"
+            x="298"
+            y="42"
+            fontSize="9.5"
             fill="#9CA3AF"
             fontFamily="sans-serif"
           >
@@ -170,7 +165,7 @@ export function RegionalMapSvg({
           </text>
         </svg>
 
-        {/* Pinos clicáveis com micro-interações */}
+        {/* Pinos clicáveis ancorados exatamente no vértice da rota */}
         {UNITS.map((unit) => {
           const isSelected = unit.id === activeUnit.id;
           return (
@@ -188,7 +183,7 @@ export function RegionalMapSvg({
               aria-label={`Selecionar unidade ${unit.city}`}
               className="group absolute -translate-x-1/2 -translate-y-1/2 focus:outline-none cursor-pointer"
             >
-              <span className="relative flex flex-col items-center">
+              <span className="relative flex h-8 w-8 items-center justify-center">
                 {isSelected && !prefersReduced ? (
                   <span className="absolute -inset-2 rounded-full bg-uniclan-red/25 animate-ping" />
                 ) : null}
@@ -204,7 +199,7 @@ export function RegionalMapSvg({
                 </span>
                 <span
                   className={cn(
-                    "mt-1 whitespace-nowrap rounded-md px-2 py-0.5 text-[10px] font-bold shadow-sm transition-colors",
+                    "absolute top-full left-1/2 -translate-x-1/2 mt-1.5 whitespace-nowrap rounded-md px-2 py-0.5 text-[10px] font-bold shadow-sm transition-colors",
                     isSelected
                       ? "bg-uniclan-ink text-white"
                       : "bg-white/95 text-uniclan-ink border border-uniclan-hairline group-hover:border-uniclan-ink/30"
